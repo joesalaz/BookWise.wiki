@@ -1,4 +1,3 @@
-### Database Schema (Example)
 ```mermaid
 erDiagram
     USER ||--o{ BOOK : owns
