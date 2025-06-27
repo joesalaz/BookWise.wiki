@@ -1,5 +1,3 @@
-## Project Structure
-
 ```
 bookwise/
 |-- docs/                     # Project documentation
