@@ -22,3 +22,8 @@ erDiagram
       string name
     }
     CATEGORY ||--o{ BOOK : contains
+
+    style USER fill:#fff,stroke:#1e40af,stroke-width:2px,color:#1e40af
+    style BOOK fill:#fff,stroke:#1e40af,stroke-width:2px,color:#1e40af
+    style CATEGORY fill:#fff,stroke:#1e40af,stroke-width:2px,color:#1e40af
+```
