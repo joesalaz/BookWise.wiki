@@ -1,11 +1,15 @@
-```
+---
+
+# Project Structure
+
+```plaintext
 bookwise/
 |-- docs/                     # Project documentation
 |-- public/
+|   |-- images/               # Static images for the app (planned)
+|   |-- javascripts/          # Client-side JavaScript files
 |   |-- stylesheets/          # Tailwind source and output CSS
 |   |-- uploads/              # Book cover images (planned)
-|   |-- javascripts/          # Client-side JavaScript files
-|   |-- images/               # Static images for the app (planned)
 |-- server/
 |   |-- bin/                  # App entry point (www)
 |   |-- classes/              # Custom JS classes for OOP code
@@ -24,8 +28,25 @@ bookwise/
 |   |   |-- landing.hbs       # Landing page main view
 |   |   |-- ...               # Other main views
 |   |-- app.js                # Main Express app
+|-- .env.example              # Example environment variables file
+|-- .gitignore                # Containing node_modules, sqlite database ...
+|-- LICENSE                   # MIT opensource license
+|-- package-lock.json
 |-- package.json
 |-- README.md                 # Main documentation  
 |-- tailwind.config.js        # Tailwind CSS configuration
-|-- .env.example              # Example environment variables file
 ```
+
+---
+
+## Folder Explanations
+
+- **docs/**: Project documentation (deprecated if using Wiki)
+- **public/**: Static assets (images, JS, CSS, uploads)
+- **server/**: All backend code and configuration
+- **generate-tree.js**: Script to generate the directory tree for documentation
+
+For details on layouts and modals, see [Project Structure Update](./Project-Structure-Update.md).  
+Return to the [Wiki Home](./Home.md).
+
+---
