@@ -41,10 +41,3 @@ For the latest updates and progress, see the [Issue Tracker](https://github.com/
 Return to the [Wiki Home](Home).
 
 ---
-
-**Edit message:**  
-```
-Added Roadmap page: outlined To Do and Backlog features, and linked to Issue Tracker and Wiki Home.
-```
-
-Say **next** when you want the following page or section.
