@@ -46,7 +46,7 @@ bookwise/
 - **server/**: All backend code and configuration
 - **generate-tree.js**: Script to generate the directory tree for documentation
  
-For details on layouts and modals, see [Project Structure Update](./Project-Structure-Update.md).  
+For details on layouts and modals, see [Project Structure Update](Project-Structure-Update).  
 Return to the [Wiki Home](Home).
 
 ---
