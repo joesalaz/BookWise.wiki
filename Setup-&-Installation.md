@@ -1,39 +1,46 @@
-
 ```markdown
 # Setup & Installation
 
 ## 1. Clone the repository
+
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/your-username/bookwise.git
+cd bookwise
 ```
 
 ## 2. Install dependencies
+
 ```bash
 npm install
 ```
 
 ## 3. Set up your database
-- Configure your database in `config/config.json` (default is SQLite).
+
+- Configure your database in `server/config/config.json` (default is SQLite).
 - Run migrations:
-```bash
-npx sequelize-cli db:migrate
-```
+
+    ```bash
+    npx sequelize-cli db:migrate
+    ```
 
 ## 4. (Optional) Seed the database with demo data
+
 ```bash
 npx sequelize-cli db:seed:all
 ```
 
 ## 5. Build Tailwind CSS
+
 ```bash
 npx tailwindcss -i ./public/stylesheets/tailwind.css -o ./public/stylesheets/output.css --watch
 ```
 
 ## 6. Run the app
+
 ```bash
 npm start
 ```
+
 Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
@@ -63,6 +70,9 @@ You do not need a `.env` file on the server.
 
 **Tailwind CSS Note:**  
 Tailwind CSS should be built locally before deployment. The generated `output.css` file is committed and used directly in production. There is no need to run Tailwind on Render or in production.
+
+---
+
+For more on environment variables, see [Environment Setup](./Environment-Setup.md).  
+Return to the [Wiki Home](./Home.md).
 ```
-
-
