@@ -27,6 +27,6 @@ Here is the **Features** page, ready to copy and paste, with formatting consiste
 - Dashboard stats (total books, categories, reading progress)
 - Admin features (optional)
 
-> See the [Roadmap](./Roadmap.md) for more details on planned features and progress.
+> See the [Roadmap](Roadmap) for more details on planned features and progress.
 
 ---
