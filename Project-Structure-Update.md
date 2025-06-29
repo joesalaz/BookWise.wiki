@@ -1,5 +1,3 @@
-Absolutely! Here is the **Project Structure Update: Layouts and Modals** wiki page, ready to copy and paste, with a link back to Wiki Home at the bottom:
-
 ---
 
 # Project Structure Update: Layouts and Modals
@@ -28,26 +26,23 @@ server/views/
 
 ---
 
-## How to register and use layouts and partials in `app.js`
+## How layouts and partials are registered and used in app.js
 
+> **Note:**  
+> **You do not need to manually register Handlebars partials in app.js.**  
+> All `.hbs` partials in the `views/partials/` directory (and its subdirectories) are automatically registered by a recursive function in app.js.  
+> Simply add your new partial file to the appropriate folder, and it will be available for use in your templates.
+
+**Layouts:**  
+Your main layout file should be at `views/layouts/layout.hbs` and contain `{{{body}}}` where page content will be injected.  
+You can specify the default layout in app.js with:
 ```js
-const hbs = require('hbs');
-const path = require('path');
-
-// Register partials (for header, footer, modals, etc.)
-hbs.registerPartials(path.join(__dirname, 'views', 'partials'));
-hbs.registerPartials(path.join(__dirname, 'views', 'layouts'));
-
-app.set('views', path.join(__dirname, 'views'));
-app.set('view engine', 'hbs');
-
-// Set the default layout to use views/layouts/layout.hbs
 app.set('view options', { layout: 'layouts/layout' });
 ```
 
 **Usage:**  
-Your main layout file should be at `views/layouts/layout.hbs` and contain `{{{body}}}` where page content will be injected.  
-In your views, you can include layout partials with `{{> header}}` and `{{> footer}}`, and modal partials with `{{> modals/aboutModal}}`.
+- In your views, include layout partials with `{{> header}}` and `{{> footer}}`.
+- Include modal partials with `{{> modals/aboutModal}}`, etc.
 
 ---
 
