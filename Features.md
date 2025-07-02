@@ -2,15 +2,22 @@ Here is the **Features** page, ready to copy and paste, with formatting consiste
 
 ---
 
-# Features
-
+Features
 - Add, edit, and categorize your books
 - In-app reading for EPUB, PDF, and plain text books
 - Book cover uploads (file or URL)
 - Secure user authentication (signup & login)
+- **Email verification with token expiry and resend functionality**
 - Responsive dashboard and profile pages
 - Search and filter books by title, author, or category
+---
 
+### Email Verification
+
+- Users must verify their email address after signup.
+- Verification emails are sent using Resend SMTP.
+- Tokens expire after 24 hours; users can request a new verification email if needed.
+- Only verified users can log in.
 ---
 
 ## Planned Features
