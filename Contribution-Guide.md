@@ -18,6 +18,10 @@
 
 ---
 
-Return to the [Wiki Home](Home).
+## Commit Signing
+
+All commits are now GPG signed and verified. This helps ensure authenticity and credibility for the project. If you contribute, please consider signing your commits as well. Earlier commits were unsigned due to initial setup, but this has been rectified for transparency.
 
 ---
+
+Return to the [Wiki Home](Home).
