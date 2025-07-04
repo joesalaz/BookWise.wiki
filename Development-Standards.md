@@ -20,3 +20,9 @@
 - Keep functions and files focused and modular.
 - Use environment variables for sensitive configuration.
 - Keep third-party dependencies up to date.
+
+---
+
+### Commit Verification
+
+To maintain project integrity, all commits are now GPG signed and verified. This practice was adopted after initial setup, so some early commits are unsigned. Going forward, verified commits are required for all contributions.
