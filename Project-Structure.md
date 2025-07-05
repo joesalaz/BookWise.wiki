@@ -1,52 +1,81 @@
+Here’s an updated **Project Structure** section for your wiki and README, based on your **current structure** (from structure.txt) and following the style of your previous documentation:
+
 ---
 
 # Project Structure
 
 ```plaintext
 bookwise/
-|-- docs/                     # Project documentation
 |-- public/
-|   |-- images/               # Static images for the app (planned)
-|   |-- javascripts/          # Client-side JavaScript files
-|   |-- stylesheets/          # Tailwind source and output CSS
-|   |-- uploads/              # Book cover images (planned)
+|   |-- classes/               # Reusable JS classes (ModalManager, Toggle)
+|   |-- images/                # Static images for the app (planned)
+|   |-- javascripts/           # Client-side JavaScript files
+|   |-- stylesheets/           # Tailwind source and output CSS
+|   |-- uploads/               # Book cover images (planned)
 |-- server/
-|   |-- bin/                  # App entry point (www)
-|   |-- classes/              # Custom JS classes for OOP code
-|   |-- config/               # Database configuration
-|   |-- controllers/          # (Planned) Route controllers for MVC structure
-|   |-- migrations/           # Sequelize migration files
-|   |-- models/               # Sequelize models (User, Book, Category, etc.)
-|   |-- routes/               # Express route files
-|   |-- seeders/              # Sequelize seed files
-|   |-- views/
-|   |   |-- layouts/          # Layout partials (e.g., header.hbs, footer.hbs)
-|   |   |-- partials/
-|   |   |   |-- modals/       # Modal partials (e.g., authModal.hbs, aboutModal.hbs)
-|   |   |   |-- ...           # Other partials (navbar.hbs, etc.)
-|   |   |-- dashboard.hbs     # Dashboard main view
-|   |   |-- landing.hbs       # Landing page main view
-|   |   |-- ...               # Other main views
-|   |-- app.js                # Main Express app
-|-- .env.example              # Example environment variables file
-|-- .gitignore                # Containing node_modules, sqlite database ...
-|-- LICENSE                   # MIT opensource license
+|   |-- app.js                 # Main Express app
+|   |-- bin/
+|   |   \-- www                # App entry point
+|   |-- classes/               # Custom JS classes for OOP code
+|   |-- config/
+|   |   \-- config.json        # Database configuration
+|   |-- controllers/
+|   |   \-- authController.js  # Auth logic and email verification
+|   |-- middleware/            # Custom Express middleware
+|   |   |-- auth.js
+|   |   \-- session.js
+|   |-- migrations/            # Sequelize migration files
+|   |-- models/                # Sequelize models (User, Book, Category, etc.)
+|   |-- routes/                # Express route files
+|   |   |-- auth.js
+|   |   |-- book.js
+|   |   |-- books.js
+|   |   |-- dashboard.js
+|   |   |-- index.js
+|   |   \-- users.js
+|   |-- seeders/               # Sequelize seed files
+|   |-- test-smtp.js           # SMTP test script for email
+|   \-- views/
+|       |-- book.hbs
+|       |-- books.hbs
+|       |-- check-email.hbs
+|       |-- dashboard.hbs
+|       |-- error.hbs
+|       |-- landing.hbs
+|       |-- layouts/
+|       |   \-- layout.hbs
+|       \-- partials/
+|           |-- modals/
+|           |   |-- aboutModal.hbs
+|           |   |-- authModal.hbs
+|           |   \-- contactModal.hbs
+|           \-- structure/
+|               |-- footer-dashboard.hbs
+|               |-- footer-landing.hbs
+|               |-- header-dashboard.hbs
+|               \-- header-landing.hbs
+|-- .env.example               # Example environment variables file
+|-- .gitignore                 # Node, DB, and other ignores
+|-- generate-tree.js           # Script to generate this tree
+|-- LICENSE                    # MIT opensource license
 |-- package-lock.json
 |-- package.json
-|-- README.md                 # Main documentation  
-|-- tailwind.config.js        # Tailwind CSS configuration
+|-- README.md                  # Main documentation  
+|-- tailwind.config.js         # Tailwind CSS configuration
+|-- .sequelizerc               # Sequelize config
+\-- gpg-test.txt               # GPG test file
 ```
 
 ---
 
 ## Folder Explanations
 
-- **docs/**: Project documentation (deprecated if using Wiki)
-- **public/**: Static assets (images, JS, CSS, uploads)
+- **public/**: Static assets (JS, CSS, images, uploads)
 - **server/**: All backend code and configuration
+- **server/views/partials/modals/**: Modal partials (auth, about, contact)
+- **server/views/partials/structure/**: Header and footer partials for landing and dashboard
 - **generate-tree.js**: Script to generate the directory tree for documentation
- 
-For details on layouts and modals, see [Project Structure Update](Project-Structure-Update).  
+
 Return to the [Wiki Home](Home).
 
 ---
